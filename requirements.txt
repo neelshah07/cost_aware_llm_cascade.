@@ -1,0 +1,9 @@
+﻿pandas
+numpy
+scikit-learn
+pyyaml
+datasets
+matplotlib
+seaborn
+scipy
+tqdm
